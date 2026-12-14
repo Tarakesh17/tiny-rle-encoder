@@ -7,7 +7,7 @@ A tiny Node.js run-length encoder built for make.fun's [Tiny RLE bounty](https:/
 ## Result
 
 - **100/100** on make.fun's dev grader — all 3 public cases
-- **327.678 bytes** compressed, the bounty's ranking metric
+- **327.678 bytes** compressed at the submitted commit, the bounty's ranking metric
 - Handles the maximum 100 lines × 10,000 letters inside the 5-second per-case cap
 
 ## Run it
